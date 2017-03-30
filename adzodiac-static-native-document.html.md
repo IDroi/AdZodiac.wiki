@@ -104,7 +104,7 @@
 ```java
   private RecyclerView mRecyclerView;
   private AdZodiacRecyclerAdapter mAdZodiacAdAdapter;
-  private static final String MY_AD_UNIT_ID = "myAdUnitId";
+  private static final String YOUR_STATIC_NATIVE_AD_UNIT_ID = "mNativeAdUnitId";
 
   @Override
   public void onCreate(Bundle savedInstanceState) {
@@ -144,7 +144,7 @@
                 .build();
 
       // 當使用者回到你的應用程式，則開始下載廣告
-      mAdZodiacAdAdapter.loadAds(MY_AD_UNIT_ID, parameters);
+      mAdZodiacAdAdapter.loadAds(YOUR_STATIC_NATIVE_AD_UNIT_ID, parameters);
       super.onResume();
   }
 ```
