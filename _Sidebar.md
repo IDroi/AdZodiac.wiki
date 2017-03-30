@@ -1,6 +1,6 @@
 # AdZodiac Android API
 
-### [首頁](./adzodiac-home.html)
+### [首頁](./)
 
 ### [快速入門](./adzodiac-getting-started.html)
 
