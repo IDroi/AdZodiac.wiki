@@ -1,9 +1,9 @@
 # 關鍵字參數
 AdZodiac應用程式介面提供三種機制與關鍵字幫助你瞄準你的廣告群眾。
 
-* [排序方法](./adzodiac-keyword-parameters.html#ranking-methods)
-* [群眾特徵](./adzodiac-keyword-parameters.html#audience-properties)
-* [推薦類別](./adzodiac-keyword-parameters.html#recommendation-categories)
+* [排序方法](./adzodiac-keyword-parameters.html#排序方法)
+* [群眾特徵](./adzodiac-keyword-parameters.html#群眾特徵)
+* [推薦類別](./adzodiac-keyword-parameters.html#推薦類別)
 
 範例程式：
 ```java
