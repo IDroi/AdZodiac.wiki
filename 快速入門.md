@@ -11,6 +11,8 @@
 
 ### 申請AdZodiac帳號與廣告單位識別碼
 
+（敬請期待...）
+
 ### 下載AdZodiac安卓應用程式介面
 AdZodiac應用程式介面以JAR的形式放在github上面，你只需要更新你的`app`的`build.gradle`裡面的`repositories`和`dependencies`即可。
 ```gradle
