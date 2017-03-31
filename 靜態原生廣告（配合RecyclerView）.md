@@ -123,11 +123,13 @@
             .build();
 
       // 把剛剛的ViewBinder設定到你的渲染器
-      AdZodiacStaticNativeAdRenderer adRenderer = new AdZodiacStaticNativeAdRenderer(viewBinder);
+      AdZodiacStaticNativeAdRenderer adZodiacStaticNativeAdRenderer = new AdZodiacStaticNativeAdRenderer(viewBinder);
+      GooglePlayServicesAdRenderer googlePlayServicesAdRenderer = new GooglePlayServicesAdRenderer(viewBinder);
 
       // 設定AdZodiacRecyclerAdapter
       mAdZodiacAdAdapter = new AdZodiacRecyclerAdapter(this, myAdapter);
-      mAdZodiacAdAdapter.registerAdRenderer(adRenderer);
+      mAdZodiacAdAdapter.registerAdRenderer(adZodiacStaticNativeAdRenderer);
+      mAdZodiacAdAdapter.registerAdRenderer(googlePlayServicesAdRenderer);
 
       mRecyclerView.setAdapter(mAdZodiacAdAdapter);
   }
