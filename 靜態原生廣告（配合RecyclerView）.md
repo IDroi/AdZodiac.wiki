@@ -179,6 +179,24 @@
     mRecyclerAdapter.loadAds(adUnitId);
     ```
 
+4. (選擇性)添加其他渲染器
+
+    若你使用打開Facebook, Google, Flurry廣告網路來源，那麼你就要額外註冊以下的渲染器：
+    ```java
+    FacebookAdRenderer facebookAdRenderer = new FacebookAdRenderer(viewBinder);
+    GooglePlayServicesAdRenderer googlePlayServicesAdRenderer = new GooglePlayServicesAdRenderer(viewBinder);
+    FlurryViewBinder flurryViewBinder = new FlurryViewBinder.Builder(viewBinder)
+            .videoViewId(R.id.native_main_video)
+            .build();
+    FlurryNativeAdRenderer flurryNativeAdRenderer = new FlurryNativeAdRenderer(flurryViewBinder);
+
+    mAdZodiacSingleNative.registerAdRenderer(facebookAdRenderer);
+    mAdZodiacSingleNative.registerAdRenderer(googlePlayServicesAdRenderer);
+    mAdZodiacSingleNative.registerAdRenderer(flurryNativeAdRenderer);
+    ```
+
+5. 記得在`Activity`裡的`onDestroy()`或`Fragment`裡的`onDestroyView()`呼叫`AdZodiacRecyclerAdapter`物件的`destroy()`方法。
+
 範例程式：
 
 ```java
