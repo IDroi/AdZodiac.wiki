@@ -78,7 +78,7 @@
     android:layout_height="wrap_content"
     android:background="@android:color/white"
     android:clickable="true">
-    <ImageView android:id="@+id/native_icon_image"
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@+id/native_icon_image"
         android:layout_width="64dp"
         android:layout_height="64dp"
         android:background="@null"
@@ -116,7 +116,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content" />
 
-    <ImageView android:id="@+id/native_main_image"
+    <com.facebook.drawee.view.SimpleDraweeView android:id="@+id/native_main_image"
         android:layout_width="match_parent"
         android:layout_height="@dimen/native_main_image_height"
         android:background="@null"
@@ -157,7 +157,7 @@
         android:clickable="true"
         android:paddingBottom="10dp" />
 
-    <ImageView
+    <com.facebook.drawee.view.SimpleDraweeView
         android:id="@+id/native_privacy_information_icon_image"
         android:layout_width="40dp"
         android:layout_height="40dp"
