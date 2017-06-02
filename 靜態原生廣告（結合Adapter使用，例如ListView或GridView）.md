@@ -4,9 +4,9 @@
 
 加入靜態原生廣告於你的應用程式只需要下面幾個步驟：
 
-1.定義你的`ViewBinder`來創造廣告內容的圖層`View`
-2.創立`AdZodiacAdAdapter`來囊括原本訊息流的`Adapter`
-3.使用API下載靜態原生廣告
+1. 定義你的`ViewBinder`來創造廣告內容的圖層`View`
+2. 創立`AdZodiacAdAdapter`來囊括原本訊息流的`Adapter`
+3. 使用API下載靜態原生廣告
 
 ### 預先準備
 在你下載AdZodiac靜態原生廣告之前，你需要先依照[快速入門](./快速入門)內的流程完成創立AdZodiac帳號與**廣告單位識別碼**，並且整合AdZodiac Android API到你的專案。
@@ -42,7 +42,7 @@
 
 2. 定義你的`ViewBinder`並註冊到`AdapterAdAdapter`
 
-    AdZodiac的廣告渲染器將會使用你的`ViewBinder`來渲染你的廣告內容，你必須在Activity `onCreate` 或者 Fragment `onCreateView()`定義它。
+    AdZodiac的廣告渲染器將會使用你的`ViewBinder`來渲染你的廣告內容，你必須在Activity `onCreate()` 或者 Fragment `onCreateView()`定義它。
 
     ```java
     // set up your original adapter
