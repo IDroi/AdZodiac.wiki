@@ -1,1 +1,1 @@
-AdZodiac Android API, Version: 0.2.21
+AdZodiac Android API, Version: 0.2.31
